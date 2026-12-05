@@ -1,0 +1,11 @@
+# Tabela de desempate SEO/GEO — pesos, não prosa.
+# Uso: score(executor) = soma dos pesos dos sinais que valem 1.
+# Sinal incerto entra como fração (0.5) em vez de 0 ou 1.
+# O executor é uma CATEGORIA; a coluna "exemplo" cita skills de mercado que costumam ocupá-la (opcionais).
+# Skill do exemplo não instalada? Execute a categoria com o método de seo-e-geo e declare a lacuna.
+# Mudou a prioridade? Mude o número desta tabela. Não reescreva o texto da skill.
+executor	exemplo	s_tecnico	s_maquina	s_escrita	s_diagnostico	s_url	s_site
+tecnico	suíte de SEO técnico (ex.: claude-seo)	3	0	0	1	1	0
+visibilidade-ia	auditoria de GEO (ex.: geo-audit)	0	3	0	2	0	1
+escrita-otimizada	skill de SEO para IA/escrita (ex.: ai-seo)	0	2	3	-1	1	0
+auditoria-geral	auditoria de SEO clássica (ex.: seo-audit)	2	-2	0	2	0	1
